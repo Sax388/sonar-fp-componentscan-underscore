@@ -1,0 +1,8 @@
+# IDE
+.gradle/*
+.idea/*
+.vscode
+
+# Build
+build/*
+gradlew.bat
